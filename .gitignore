@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 依赖目录（按需保留）
+node_modules/
